@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Ovos Spinel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #fff7cc, #ffffff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .logo {
+      font-size: 50px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 26px;
+      color: #d4a017;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 25px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 12px 0;
+      padding: 15px;
+      border-radius: 12px;
+      text-decoration: none;
+      color: #000;
+      font-weight: 500;
+      background: #ffd84d;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: all 0.25s ease;
+    }
+
+    .link:hover {
+      transform: scale(1.05);
+      background: #f4c542;
+    }
+
+    .link span {
+      font-size: 18px;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 12px;
+      color: #999;
+    }
+
+    /* Animação suave */
+    .link {
+      animation: fadeUp 0.6s ease forwards;
+      opacity: 0;
+    }
+
+    .link:nth-child(1) { animation-delay: 0.2s; }
+    .link:nth-child(2) { animation-delay: 0.4s; }
+    .link:nth-child(3) { animation-delay: 0.6s; }
+    .link:nth-child(4) { animation-delay: 0.8s; }
+
+    @keyframes fadeUp {
+      from {
+        transform: translateY(20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="logo">🥚</div>
+  <h1>Ovos Spinel</h1>
+  <p>Fresquinhos direto da granja 🐔</p>
+
+  <!-- WhatsApp -->
+  <a class="link" href="https://wa.me/5515SEUNUMEROAQUI" target="_blank">
+    <span>📲</span> WhatsApp
+  </a>
+
+  <!-- Google Maps -->
+  <a class="link" href="https://www.google.com/maps/search/?api=1&query=Rua+Joaquim+Murtinho,+179+Sorocaba+SP" target="_blank">
+    <span>📍</span> Nossa localização
+  </a>
+
+  <!-- Site -->
+  <a class="link" href="#" target="_blank">
+    <span>🌐</span> Nosso site
+  </a>
+
+  <!-- Email -->
+  <a class="link" href="mailto:ovospinelsorocaba@gmail.com">
+    <span>📧</span> Enviar email
+  </a>
+
+  <div class="footer">
+    📍 Rua Joaquim Murtinho, 179 – Sorocaba/SP
+  </div>
+</div>
+
+</body>
+</html>
